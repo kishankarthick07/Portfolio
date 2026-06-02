@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cybersecurity portfolio of Kishan Karthick A S, Cybersecurity Student, CTF Player, and Security Research Enthusiast.">
+  <title>Kishan Karthick A S | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading portfolio">
+    <div class="scanner"></div>
+    <p>Initializing secure session...</p>
+  </div>
+
+  <canvas id="matrixCanvas" aria-hidden="true"></canvas>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <a href="#home" class="brand" aria-label="Kishan Karthick A S home">
+        <span class="brand-mark">K</span>
+        <span>Kishan<span class="accent">.sec</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#profiles">Profiles</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Cybersecurity Engineer Portfolio</p>
+          <h1>Kishan Karthick A S</h1>
+          <p class="hero-title">Cybersecurity Student | CTF Player | Security Research Enthusiast</p>
+          <p class="typing-line"><span id="typedText"></span><span class="cursor">|</span></p>
+          <p class="hero-tagline">Building secure systems, solving CTF challenges, and creating innovative cybersecurity solutions.</p>
+          <div class="hero-socials" aria-label="Social profile links">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">TryHackMe</a>
+            <a href="#">LeetCode</a>
+          </div>
+          <div class="hero-actions">
+            <a class="btn primary" href="assets/resume/Resume.pdf" download="Kishan_Karthick_Resume.pdf">Download Resume</a>
+            <a class="btn secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="profile-panel glass reveal">
+          <div class="profile-image" role="img" aria-label="Professional profile image placeholder">
+            <span>KK</span>
+          </div>
+          <div class="status-row">
+            <span class="pulse"></span>
+            <span>Available for cybersecurity internships</span>
+          </div>
+          <div class="mini-terminal">
+            <p><span>$</span> scan --profile kishan</p>
+            <p class="terminal-ok">status: ethical hacker in training</p>
+            <p class="terminal-ok">focus: secure systems + CTFs</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid reveal">
+        <article class="stat-card glass">
+          <strong data-counter="15">0</strong><span>Reverse Engineering Challenges</span>
+        </article>
+        <article class="stat-card glass">
+          <strong data-counter="90">0</strong><span>LeetCode Problems</span>
+        </article>
+        <article class="stat-card glass">
+          <strong data-counter="855">0</strong><span>Skillrack Problems</span>
+        </article>
+        <article class="stat-card glass">
+          <strong data-counter="35">0</strong><span>TryHackMe Rooms</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About Me</p>
+        <h2>Security-minded builder with a CTF edge.</h2>
+      </div>
+      <div class="about-card glass reveal">
+        <p>I am a Cybersecurity undergraduate at Sri Eshwar College of Engineering with a strong interest in ethical hacking, penetration testing, network security, malware analysis, and secure software development.</p>
+        <p>I actively participate in Capture The Flag competitions, build cybersecurity-focused projects, and continuously explore emerging technologies including AI-driven security solutions and blockchain-based verification systems.</p>
+        <p>My goal is to become a skilled cybersecurity professional capable of defending modern systems against evolving cyber threats.</p>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Education</p>
+        <h2>Academic timeline</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item glass reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-date">2024 - 2028</p>
+          <h3>Sri Eshwar College of Engineering</h3>
+          <p>B.E Computer Science Engineering (Cybersecurity)</p>
+          <strong>CGPA: 8.14</strong>
+        </article>
+        <article class="timeline-item glass reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-date">2024</p>
+          <h3>Sri Ramana Vidyalaya</h3>
+          <p>Higher Secondary Certificate</p>
+          <strong>HSC: 92.3%</strong>
+        </article>
+        <article class="timeline-item glass reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-date">2022</p>
+          <h3>Sri Ramana Vidyalaya</h3>
+          <p>Secondary School Leaving Certificate</p>
+          <strong>SSLC: 89.8%</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Professional experience</h2>
+      </div>
+      <article class="experience-card glass reveal">
+        <div>
+          <p class="timeline-date">May 2025</p>
+          <h3>Cybersecurity Intern - Infoziant</h3>
+        </div>
+        <ul class="check-list">
+          <li>Developed a Capture The Flag platform to simulate real-world cybersecurity scenarios.</li>
+          <li>Implemented security mechanisms and platform functionality.</li>
+          <li>Performed testing and validation of security features.</li>
+          <li>Collaborated with mentors to improve platform reliability and security.</li>
+          <li>Applied secure development practices throughout the project lifecycle.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Security projects and applied systems</h2>
+      </div>
+      <div class="filter-bar reveal" aria-label="Project filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI Security</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="network">Network</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card glass reveal" data-category="ai">
+          <p class="project-category">AI-Powered Cybersecurity Platform</p>
+          <h3>IDLOCK</h3>
+          <p>IDLOCK detects deepfake content, verifies ID authenticity, matches selfies against ID documents, generates fraud scores, stores verification records securely using blockchain technology, and enables secure reporting of suspicious uploads.</p>
+          <div class="tag-row"><span>Python</span><span>Machine Learning</span><span>Computer Vision</span><span>Blockchain</span></div>
+        </article>
+        <article class="project-card glass reveal" data-category="ai">
+          <p class="project-category">Fraud Detection Platform</p>
+          <h3>Internsecure</h3>
+          <p>Developed a platform that identifies fake internship and job opportunities using a custom rule-based engine called RedFlag.</p>
+          <ul class="compact-list"><li>Suspicious keyword detection</li><li>Risk scoring mechanism</li><li>Fraud pattern identification</li><li>Verification recommendations</li></ul>
+          <div class="tag-row"><span>Python</span><span>Rule-Based Systems</span></div>
+        </article>
+        <article class="project-card glass reveal" data-category="ml">
+          <p class="project-category">ML Email Security</p>
+          <h3>Symptom Triager System</h3>
+          <p>Built a phishing email classifier using the Naive Bayes Machine Learning algorithm with email classification, text preprocessing, feature extraction, and phishing detection.</p>
+          <p class="achievement-line">Achieved over 90% classification accuracy.</p>
+          <div class="tag-row"><span>Python</span><span>Machine Learning</span><span>NLP</span></div>
+        </article>
+        <article class="project-card glass reveal" data-category="network">
+          <p class="project-category">Network Control Tool</p>
+          <h3>NetDictator</h3>
+          <p>Developed a network control tool that enables administrators to regulate internet access through traffic filtering, rule-based access control, network management, and security policy enforcement.</p>
+          <div class="tag-row"><span>Python</span><span>Networking</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Technical Skills</p>
+        <h2>Tools, languages, and security concepts</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass reveal">
+          <h3>Programming Languages</h3>
+          <div class="skill" data-level="92"><span>Python</span><div><i></i></div></div>
+          <div class="skill" data-level="78"><span>C</span><div><i></i></div></div>
+          <div class="skill" data-level="80"><span>C++</span><div><i></i></div></div>
+          <div class="skill" data-level="68"><span>Java</span><div><i></i></div></div>
+          <div class="skill" data-level="72"><span>Bash</span><div><i></i></div></div>
+        </article>
+        <article class="skill-card glass reveal">
+          <h3>Cybersecurity Tools</h3>
+          <div class="skill" data-level="84"><span>Nmap</span><div><i></i></div></div>
+          <div class="skill" data-level="78"><span>Burp Suite</span><div><i></i></div></div>
+          <div class="skill" data-level="74"><span>Wireshark</span><div><i></i></div></div>
+          <div class="skill" data-level="70"><span>Gobuster</span><div><i></i></div></div>
+          <div class="skill" data-level="66"><span>Ghidra</span><div><i></i></div></div>
+        </article>
+        <article class="skill-card glass reveal">
+          <h3>Databases & Dev Tools</h3>
+          <div class="tag-cloud"><span>MongoDB</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>Canva</span></div>
+        </article>
+        <article class="skill-card glass reveal">
+          <h3>Core Concepts</h3>
+          <div class="tag-cloud"><span>DSA</span><span>OOP</span><span>Computer Networks</span><span>Web Security</span><span>Penetration Testing</span><span>Secure Coding</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="achievements">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Achievements</p>
+        <h2>Wins and community work</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="info-card glass reveal"><span>01</span><h3>First Prize</h3><p>Hack ML Machine Learning Hackathon</p></article>
+        <article class="info-card glass reveal"><span>02</span><h3>CTF Organizer</h3><p>Successfully conducted 2 Capture The Flag competitions.</p></article>
+        <article class="info-card glass reveal"><span>03</span><h3>Qualification Rounds</h3><p>Organized 3 qualification rounds.</p></article>
+        <article class="info-card glass reveal"><span>04</span><h3>Challenge Author</h3><p>Created 15+ Reverse Engineering CTF challenges.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Certifications</p>
+        <h2>Verified learning path</h2>
+      </div>
+      <div class="cert-grid">
+        <article class="cert-card glass reveal">SQL Basics <span>HackerRank</span></article>
+        <article class="cert-card glass reveal">SQL Intermediate <span>HackerRank</span></article>
+        <article class="cert-card glass reveal">SQL Advanced <span>HackerRank</span></article>
+        <article class="cert-card glass reveal">Network Defense Essentials <span>EC-Council</span></article>
+        <article class="cert-card glass reveal">Python Programming Masterclass <span>Udemy</span></article>
+        <article class="cert-card glass reveal">Mastering DSA using C & C++ <span>Udemy</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="profiles">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Coding Profiles</p>
+        <h2>Problem solving and security practice</h2>
+      </div>
+      <div class="profile-grid">
+        <article class="coding-card glass reveal"><h3>LeetCode</h3><p>90+ Problems</p><span>Contest Rating: 1427</span></article>
+        <article class="coding-card glass reveal"><h3>CodeChef</h3><p>60+ Problems</p><span>Competitive coding practice</span></article>
+        <article class="coding-card glass reveal"><h3>HackerRank</h3><p>2 Star C</p><span>Bronze</span></article>
+        <article class="coding-card glass reveal"><h3>Skillrack</h3><p>855+ Problems</p><span>Consistent problem solving</span></article>
+        <article class="coding-card glass reveal"><h3>TryHackMe</h3><p>Top 25% Rank</p><span>35+ Rooms | Level: 0x6 Voyager</span></article>
+        <article class="coding-card glass reveal"><h3>PortSwigger</h3><p>5+ Labs</p><span>Web Security Academy</span></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's connect securely.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info glass reveal">
+          <a href="tel:6382237758"><span>Phone</span>6382237758</a>
+          <a href="mailto:kishankarthick.as2024csecs@sece.ac.in"><span>Email</span>kishankarthick.as2024csecs@sece.ac.in</a>
+          <a href="#" aria-label="GitHub profile"><span>GitHub</span>Add GitHub Link</a>
+          <a href="#" aria-label="LinkedIn profile"><span>LinkedIn</span>Add LinkedIn Link</a>
+          <a href="#" aria-label="TryHackMe profile"><span>TryHackMe</span>Add TryHackMe Link</a>
+          <a href="#" aria-label="LeetCode profile"><span>LeetCode</span>Add LeetCode Link</a>
+          <div class="social-row" aria-label="Social links">
+            <a href="#" aria-label="GitHub">GH</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+            <a href="#" aria-label="TryHackMe">THM</a>
+            <a href="#" aria-label="LeetCode">LC</a>
+          </div>
+          <button class="btn secondary copy-email" id="copyEmail" type="button">Copy Email</button>
+        </div>
+        <form class="contact-form glass reveal" id="contactForm">
+          <label>Name<input type="text" name="name" placeholder="Your name" required></label>
+          <label>Email<input type="email" name="email" placeholder="you@example.com" required></label>
+          <label>Message<textarea name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea></label>
+          <button class="btn primary" type="submit">Send Message</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Kishan Karthick A S © 2026 | Cybersecurity Portfolio</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
